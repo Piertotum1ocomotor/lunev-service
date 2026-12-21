@@ -310,3 +310,145 @@ footer p{margin-right:auto;font-weight:450;color:#c6d6cf}
   article.reveal:nth-child(3){animation-delay:.18s}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Service directory and service pages */
+.service-top,.read,.crumbs,.directory-title,.service-area,.related a,.meter,.tasks label{display:flex;align-items:center}
+.service-top,.directory-title,.service-area{justify-content:space-between;gap:24px}
+.read{width:fit-content;gap:12px;color:var(--green);font-weight:650;font-size:16px;line-height:1.4;padding-block:9px}
+.read svg,.related svg{width:22px;transform:rotate(-45deg)}
+.service-grid article{display:flex;flex-direction:column;position:relative}
+.service-grid article .read{padding-top:24px;margin-top:auto;padding-bottom:0}
+.service-grid .read svg{width:21px;margin:0}
+.service-grid .read:after{content:"";position:absolute;inset:0}
+.inner .opening{position:relative}
+.inner .header nav a[aria-current]{color:var(--gold)}
+.inner main{background:radial-gradient(ellipse at 70% 0,#154236,transparent 58%),var(--dark)}
+.crumbs{padding:32px var(--pad) 0;color:#d0dfd7;gap:14px;font-size:14px;flex-wrap:wrap}
+.crumbs i{width:6px;height:6px;border-right:1px solid currentColor;border-top:1px solid currentColor;transform:rotate(45deg);opacity:.7}
+.crumbs span{color:#fff}
+.inner h1{color:#fff;font-size:clamp(54px,5.55vw,92px);line-height:1.07;letter-spacing:-.03em}
+.directory-title{margin:0 var(--pad) 44px}
+.directory-title h1{margin-bottom:0}
+.directory-title h1 span{display:inline}
+.directory-title .location{margin-top:32px}
+.tiles,.related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.8vw,30px)}
+.tiles{background:linear-gradient(transparent 36%,var(--milk) 36%);padding:0 var(--pad) clamp(58px,6.6vw,104px)}
+.tile{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:white;box-shadow:0 12px 35px #0e2d2210}
+.service-photo{position:relative;overflow:hidden;isolation:isolate;background-color:#1d4437}
+.service-photo:before{content:"";position:absolute;inset:0;background-image:url("./assets/services.webp");background-size:306% auto;background-position:var(--pos) center;background-repeat:no-repeat;z-index:-1}
+.picture-0{--pos:.52%}
+.picture-1{--pos:50%}
+.picture-2{--pos:99.48%}
+.tile .service-photo{aspect-ratio:1.46}
+.tile .picture-0:before{background-position-y:79%}
+.tile-body{display:flex;flex-direction:column;flex:1;padding:clamp(20px,2.1vw,34px)}
+.tile-body h2{font-size:clamp(24px,2.15vw,36px);line-height:1.18}
+.tile-body p{color:#465c52;line-height:1.55;margin:13px 0 25px}
+.tile-body .read{margin-top:auto;justify-content:space-between;width:100%;border-top:1px solid #d5dfd8;padding:18px 0 0}
+.tile-body .read svg,.related svg{border-radius:50%;background:var(--gold);color:var(--ink);width:38px;padding:8px}
+.guidance,.service-intro{display:grid;grid-template-columns:1fr 1.25fr;gap:7vw}
+.guidance{background:#fff}
+.guidance h2,.service-area h2,.more h2{font-size:clamp(36px,3.55vw,62px)}
+.questions details,.tasks label,.work-list article{border-top:1px solid #cbd6cc}
+.questions details:last-child,.tasks label:last-child,.work-list article:last-child{border-bottom:1px solid #cbd6cc}
+.questions summary{font-size:clamp(17px,1.47vw,24px);line-height:1.35;padding:23px 0}
+.questions summary:after{flex:none}
+.questions p:not(.eyebrow){margin-top:0}
+.questions .read{display:inline-flex;margin:5px 25px 16px 0}
+.service-area{color:white;background:linear-gradient(110deg,var(--green),#0a3029);padding-block:clamp(50px,5vw,86px)}
+.service-area .eyebrow{color:var(--gold)}
+.service-area p:not(.eyebrow){color:#e1ece6;max-width:640px}
+.service-area .button{font-weight:650;flex:none;gap:20px}
+.service-intro{align-items:center;color:#fff;padding:44px var(--pad) clamp(56px,6vw,98px);grid-template-columns:1fr 1fr;gap:5vw}
+.intro-body p{color:#e0e9e3;max-width:540px;font-size:clamp(16px,1.32vw,20px);line-height:1.6;text-wrap:pretty}
+.service-intro .service-photo{aspect-ratio:1.25;border-radius:18px}
+.service-intro h1{font-size:clamp(46px,5.3vw,86px)}
+.service-intro .actions{gap:26px}
+.work-list article{display:flex;gap:22px;padding:25px 0}
+.work-list small{font-size:14px;font-weight:650;color:var(--green);padding-top:4px}
+.work-list h3{font-size:clamp(20px,1.65vw,27px)}
+.work-list p:not(.eyebrow){margin-top:8px}
+.tasks label{gap:18px;padding:21px 0;font-size:clamp(16px,1.32vw,21px)}
+.tasks input{width:23px;height:23px;flex:none;margin:0;accent-color:var(--green)}
+.tasks input:checked+span{color:#587269;text-decoration:line-through}
+.meter{margin-top:22px;gap:14px;color:var(--green);font-weight:600}
+.meter progress{appearance:none;display:block;width:60%;max-width:320px;height:7px;border:0;border-radius:8px;overflow:hidden;background:#d9e3db}
+.meter progress::-webkit-progress-bar{background:#d9e3db}
+.meter progress::-webkit-progress-value{background:var(--green)}
+.meter progress::-moz-progress-bar{background:var(--green)}
+.related{grid-template-columns:1fr 1fr;margin-top:30px}
+.related a{background:white;padding:14px 22px 14px 14px;gap:22px;border-radius:15px}
+.related .service-photo{width:26%;aspect-ratio:1.15;border-radius:9px;flex:none}
+.related h3{font-size:clamp(18px,1.6vw,27px)}
+.related svg{margin-left:auto}
+@media(hover:hover){
+  .crumbs a:hover,.inner footer a:hover{color:var(--gold)}
+  .tile:hover .service-photo:before,.related a:hover .service-photo:before{transform:scale(1.055)}
+  .tile:hover .read svg,.read:hover svg,.related a:hover svg,.service-grid article:hover .read svg{transform:rotate(0)}
+  .tile:hover,.related a:hover{transform:translateY(-5px)}
+  .questions summary:hover,.tasks label:hover{color:var(--green)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .service-photo:before{transition:transform .75s var(--ease)}
+  .tile,.intro-body,.service-intro .service-photo,.directory-title{animation:rise .75s var(--ease) backwards}
+  .tile:nth-child(2){animation-delay:.09s}
+  .tile:nth-child(3){animation-delay:.18s}
+  .service-intro .service-photo{animation-delay:.1s}
+  .meter progress::-webkit-progress-value{transition:width .3s ease}
+}
+@media(max-width:1050px){
+  .guidance{gap:5vw}
+  .service-intro .service-photo{aspect-ratio:1.05}
+  .service-intro .actions{gap:18px;font-size:15px}
+  .service-intro .button{gap:14px}
+  .service-area .button{max-width:36%}
+  .tile-body{padding:19px}
+  .tile-body p{font-size:15px}
+  .tile-body h2{font-size:22px}
+}
+@media(max-width:900px){
+  .service-intro h1{font-size:5.7vw}
+  .service-intro .actions{flex-wrap:wrap}
+  .service-intro .button{padding:13px 16px}
+  .service-intro .location{font-size:14px}
+  .directory-title .location{font-size:13px}
+  .related a{gap:14px;padding:12px}
+  .related svg{width:32px}
+  .tile-body h2{font-size:20px}
+  .guidance h2,.service-area h2,.more h2{font-size:34px}
+}
+@media(max-width:760px){
+  .crumbs{padding-top:22px;font-size:13px;gap:11px}
+  .service-top,.directory-title,.service-area{align-items:flex-start;flex-direction:column;gap:10px}
+  .directory-title{margin-bottom:26px}
+  .directory-title .location{margin-top:9px}
+  .directory-title h1{font-size:clamp(39px,10.75vw,57px)}
+  .tiles,.service-intro,.guidance,.related{grid-template-columns:1fr}
+  .tiles{gap:22px;background:linear-gradient(transparent 12%,var(--milk) 12%);padding-bottom:44px}
+  .tile .service-photo{aspect-ratio:1.8}
+  .tile-body{padding:22px}
+  .tile-body h2{font-size:clamp(25px,6.2vw,32px)}
+  .tile-body p{font-size:16px;margin:9px 0 20px}
+  .tile-body .read{padding-top:13px}
+  .service-area .button{max-width:100%;margin-top:14px;padding:15px 19px;font-size:15px}
+  .guidance{gap:26px}
+  .guidance h2,.service-area h2,.more h2{font-size:clamp(29px,7.8vw,42px)}
+  .questions summary{padding:18px 0;font-size:18px}
+  .service-intro{padding:30px var(--pad) 34px;gap:28px}
+  .service-intro .service-photo{aspect-ratio:1.56;border-radius:13px}
+  .service-intro .picture-0:before{background-position-y:75%}
+  .service-intro h1{font-size:clamp(35px,10.6vw,62px);margin:18px 0}
+  .service-intro .actions{gap:20px;font-size:14px}
+  .service-intro .location{font-size:13px}
+  .work-list article{padding:21px 0;gap:16px}
+  .tasks label{padding:17px 0;gap:13px}
+  .related{margin-top:16px;gap:14px}
+  .more .read,.service-top .read{padding:6px 0}
+}
+@media(max-width:380px){
+  .service-intro .actions{gap:12px;font-size:13px}
+  .service-intro .button{padding:12px;gap:8px}
+  .crumbs{font-size:12px;gap:8px}
+  .tile-body{padding:18px}
+  .related a{gap:10px}
+}

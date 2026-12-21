@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="stylesheet" href="./styles.css?v=4">
   <link rel="preload" href="./assets/oswald-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <script src="./service.js?v=3" defer></script>
 </head>
@@ -20,7 +20,7 @@
 <div class="opening">
 <header class="header">
 <a class="brand" href="#top" aria-label="Lunev Service 24/7 — в начало"><img src="./assets/mark.svg" width="54" height="54" alt=""><span>LUNEV<span class="brand-sub">SERVICE <b>24/7</b></span></span></a>
-<nav id="menu" aria-label="Разделы сайта"><a href="#equipment">Техника</a><a href="#services">Услуги</a><a href="#selection">Подбор</a><a href="#visit">Как работаем</a></nav>
+<nav id="menu" aria-label="Разделы сайта"><a href="#equipment">Техника</a><a href="./services/">Услуги</a><a href="#selection">Подбор</a><a href="#visit">Как работаем</a></nav>
 <a class="header-link" href="#route"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> Зона выезда</a>
 <button type="button" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 </header>
@@ -31,7 +31,7 @@
   <div class="location"><i></i>Москва и Московская область</div>
   <h1><span>Ремонт</span> <span>складской</span> <span>техники</span></h1>
   <p>Выезжаем на склад, находим причину поломки и ремонтируем технику на месте.</p>
-  <div class="actions"><a class="button" href="#equipment">Выбрать технику <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="secondary" href="#services">Все услуги</a></div>
+  <div class="actions"><a class="button" href="#equipment">Выбрать технику <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="secondary" href="./services/">Все услуги</a></div>
 </div>
 <div class="scene">
   <img class="hero-art" src="./assets/workshop.webp" width="1536" height="1024" fetchpriority="high" alt="Вилочный погрузчик и выездная мастерская Lunev Service">
@@ -99,25 +99,28 @@
 </section>
   <section class="section services" id="services">
     <p class="eyebrow">02 / Услуги</p>
-    <h2>Диагностика, ремонт и ТО</h2>
+    <div class="service-top"><h2>Диагностика, ремонт и ТО</h2><a class="read" href="./services/">Каталог услуг <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
     <div class="service-grid">
       <article>
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="m30 30 12 12M9 20h6l3-7 4 14 3-7h6"/></svg>
         <h3>Диагностика</h3>
         <p>Проверяем технику на вашем объекте. Выясняем, почему машина не заводится, теряет тягу или не поднимает груз.</p>
         <p>Перед покупкой оцениваем состояние выбранной машины.</p>
+      <a class="read" href="./services/diagnostics/" aria-label="Подробнее — Выездная диагностика">Подробнее <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       </article>
       <article>
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m32 6-7 7 9 9 7-7c3 10-7 18-16 14L11 43l-6-6 14-14C15 14 22 4 32 6Z"/></svg>
         <h3>Ремонт узлов</h3>
         <p>Ремонтируем двигатели, электрику, гидравлику, АКПП и МКПП. Меняем радиаторы охлаждения.</p>
         <p>Восстанавливаем механизмы подъёма и опорные элементы.</p>
+      <a class="read" href="./services/repair/" aria-label="Подробнее — Ремонт техники">Подробнее <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       </article>
       <article>
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 8H7v34h34V8h-9M16 5h16v8H16zM15 27l6 6 12-13"/></svg>
         <h3>Плановое ТО</h3>
         <p>Проводим техническое обслуживание машин разных марок и поколений. Работаем с отдельными погрузчиками и смешанными парками предприятий.</p>
         <b class="highlight">Диагностика при ТО — бесплатно</b>
+      <a class="read" href="./services/maintenance/" aria-label="Подробнее — Плановое ТО">Подробнее <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       </article>
     </div>
   </section>
